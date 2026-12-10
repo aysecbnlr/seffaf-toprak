@@ -1,89 +1,89 @@
 # Şeffaf Toprak
 
-Sakarya Üniversitesi Programlamaya Giriş dersi proje ödevim.
+My term project for the Introduction to Programming (`Programlamaya Giriş`) course at Sakarya University.
 
-Şeffaf Toprak, doğal üretim yapan küçük köy çiftçileriyle temiz gıda arayan tüketicileri ve köylerden ürün tedarik eden yerel dağıtıcıları buluşturan Python tabanlı, harita destekli bir web uygulamasıdır.
+Şeffaf Toprak is a Python and map-based web application that connects small village farmers who use natural production methods with consumers looking for clean food, as well as local distributors who source products directly from those villages.
 
-## Öğrenci Bilgileri
+## Student Information
 
-* Ders: Programlamaya Giriş
-* Ad Soyad: Ayşe Çobanlar
-* Öğrenci No: B254400012
+* Course: Introduction to Programming (`Programlamaya Giriş`)
+* Name: Ayşe Çobanlar
+* Student ID: B254400012
 
-## Projenin Amacı
+## Purpose of the Project
 
-Köylerde doğal yöntemlerle üretim yapan küçük çiftçiler, ürünlerini büyük aracılar olmadan kendi bölgeleri dışındaki alıcılara ulaştırmakta zorlanıyor. Tüketiciler ise aldığı etin, sütün, peynirin veya meyve-sebzenin gerçekten hangi köyden geldiğini ve nasıl üretildiğini görmek istiyor.
+Small village farmers often struggle to reach buyers outside their local area without relying on large intermediaries. At the same time, consumers want to know which village their meat, milk, cheese, vegetables, and fruit actually come from and how they are produced.
 
-Bu uygulamayı bu iki tarafı bir harita üzerinde buluşturmak için geliştirdim:
-1. Kullanıcı kendi şehrindeki doğal üreticileri harita ve kartlar üzerinden kolayca görebiliyor.
-2. Aranan ürün kullanıcının şehrinde yetişmiyorsa ekran boş kalmıyor, sistem otomatik olarak o ürünün yetiştiği şehirlerdeki çiftlikleri gösteriyor.
-3. Et, süt ve süt ürünleri gibi bozulabilecek gıdalar için yalnızca soğuk zincir desteği bulunan yerel dağıtıcılar eşleştiriliyor.
+I built this application to bring these sides together on a single map:
+1. Consumers can easily find natural producers in their own city through an interactive map and farm cards.
+2. When a selected product is not grown in the user's city, the screen does not stay empty. Instead, the system automatically shows farms in the regions where that product is produced.
+3. For perishable goods such as meat, milk, and dairy products, only local distributors with cold-chain support are matched.
 
-## Uygulamada Neler Var?
+## Main Features
 
-* **Konum ve Ürün Filtreleme:** Sol panelden şehir seçilebiliyor (varsayılan olarak Sakarya geliyor). Et, Süt, Süt Ürünleri, Sebze ve Meyve kategorilerinin altından 32 farklı ürün işaretlenebiliyor.
-* **Akıllı Bölge Eşleştirme (`logic.py`):** Seçilen ürün kullanıcının şehrinde varsa önce yakındaki çiftlikler listeleniyor. Örneğin Sakarya seçiliyken Portakal veya İncir işaretlenirse, sistem Antalya, Mersin ya da Aydın'daki çiftlikleri haritada açıp üstte kısa bir bilgi notu gösteriyor.
-* **Harita ve Çiftlik Kartları (`Folium`):** Çiftlikler haritada konumlarına göre renkli pinlerle görünüyor. Haritadaki bir pine ya da haritanın altındaki çiftlik kartlarına tıklandığında sağ tarafta o çiftliğin detay kartı açılıyor.
-* **Müşteri Yorumları:** Seçili çiftliğin detay kartında ortalama puanı, toplam değerlendirme sayısı ve önceki müşteri yorumları görünüyor. Henüz yorumu olmayan yeni çiftliklerde ise bilgilendirici bir boş durum mesajı çıkıyor.
-* **Üreticiler Vitrini:** Üst menüdeki Üreticiler sekmesinde tüm çiftlikler arama kutusu, şehir ve kategori filtreleriyle incelenebiliyor; alt kısımda köylerden alım yapan yerel dağıtıcılar listeleniyor.
-* **Sepet ve Teslimat Seçenekleri:** Sepete ürün eklendikten sonra kullanıcı isterse çiftlikten `0 ₺` farkla yerinden alım randevusu oluşturabiliyor, isterse o köye ulaşan bir yerel dağıtıcıdan adrese teslim sipariş verebiliyor.
-* **Kullanıcı Rolleri ve Bildirimler:** Siteye ilk giren ziyaretçiler Müşteri olarak gezer ve bildirim panellerini görmez. Üst menüden Üretici veya Dağıtıcı olarak giriş ya da kayıt yapıldığında yalnızca o hesaba ait randevular veya köy tedarik siparişleri listelenir.
-* **Aydınlık ve Karanlık Tema:** Üst bardaki tema anahtarıyla açık krem ve koyu tema arasında geçiş yapılabiliyor.
+* **Location and Product Filtering:** Users can choose their city from the left panel (defaults to Sakarya) and filter across 32 products grouped under 5 categories: Meat (`Et`), Milk (`Süt`), Dairy Products (`Süt Ürünleri`), Vegetables (`Sebze`), and Fruit (`Meyve`).
+* **Smart Region Matching (`logic.py`):** If a selected product is available in the user's city, local farms appear first. For example, if Sakarya is selected and the user checks Oranges (`Portakal`) or Figs (`İncir`), the app shows farms in Antalya, Mersin, or Aydın on the map and displays a short notice at the top.
+* **Interactive Map and Farm Cards (`Folium`):** Farms appear on the map with color-coded pins based on location and selection state. Clicking a pin on the map or a farm card below the map opens that farm's detail card on the right.
+* **Customer Reviews:** The selected farm's detail card includes a reviews section showing its average rating, total review count, and customer feedback with reviewer names, dates, star scores, and comments. Newly registered farms with no reviews yet show a clean empty-state message.
+* **Producers Showcase:** The Producers (`Üreticiler`) tab lets visitors browse all farms using search, city, and category filters, and also lists local village distributors below.
+* **Cart and Delivery Options:** After adding products to the cart, users can either schedule a `0 ₺` farm pickup appointment directly with the producer or order home delivery through a local distributor who sources from that village.
+* **User Roles and Notification Privacy:** Regular visitors browse as Customers and cannot see producer or distributor panels. Logging in or signing up as a Producer or Distributor shows only the pickup appointments or village sourcing orders belonging to that account.
+* **Light and Dark Theme:** A theme toggle in the top navigation bar switches between a warm light theme and a dark theme.
 
-## Kullanılan Teknolojiler
+## Technologies Used
 
-Uygulama harici bir veritabanı kurulumu gerektirmeden, temel Python yapılarıyla sade ve anlaşılır olacak şekilde yazıldı:
+The project avoids heavy external database setups and is written with straightforward, readable Python structures:
 
-* **Python 3:** Ana uygulama ve filtreleme mantığı (`app.py`, `logic.py`)
-* **Streamlit:** Web arayüzü, sayfa yönetimi (`session_state`) ve özel CSS stilleri
-* **Folium ve `streamlit-folium`:** Etkileşimli Türkiye haritası ve pin seçimi
-* **JSON dosyaları (`data/`):** Çiftliklerin, yerel dağıtıcıların ve bildirimlerin saklanması
+* **Python 3:** Core filtering, pricing, and notification logic (`logic.py`, `app.py`)
+* **Streamlit:** Web interface, session state management, and custom CSS styling
+* **Folium and `streamlit-folium`:** Interactive Turkey map and clickable markers
+* **JSON files (`data/`):** Local storage for farms, local distributors, and routed notifications
 
-## Klasör Yapısı
+## Project Structure
 
 ```text
 seffaf-toprak/
 ├── .streamlit/
-│   └── config.toml           # Tema ve renk ayarları
+│   └── config.toml           # Theme and color settings
 ├── data/
-│   ├── bildirimler.json      # Üretici randevu ve dağıtıcı sipariş kayıtları
-│   ├── ciftlikler.json       # 15 köy çiftliğinin konum, ürün ve yorum verileri
-│   └── distributorler.json   # 8 yerel köy dağıtıcısının rota ve araç bilgileri
-├── app.py                    # Streamlit arayüzü ve harita bileşenleri
-├── logic.py                  # Filtreleme, fiyatlandırma ve bildirim yönlendirme fonksiyonları
-├── requirements.txt          # Gerekli kütüphaneler
+│   ├── bildirimler.json      # Producer appointment and distributor order records
+│   ├── ciftlikler.json       # Data, coordinates, products, and reviews for 15 farms
+│   └── distributorler.json   # Routes and vehicle details for 8 local village distributors
+├── app.py                    # Streamlit UI, map rendering, and page navigation
+├── logic.py                  # Filtering, pricing, and notification routing functions
+├── requirements.txt          # Required Python packages
 ├── .gitignore
 └── README.md
 ```
 
-## Kurulum ve Çalıştırma
+## Setup and Running Locally
 
-Bilgisayarınızda Python 3 yüklü olması yeterlidir.
+You only need Python 3 installed on your computer.
 
-1. Projeyi indirin ve klasöre geçin:
+1. Clone the repository and enter the project folder:
    ```bash
    git clone https://github.com/aysecbnlr/seffaf-toprak.git
    cd seffaf-toprak
    ```
 
-2. Gerekli kütüphaneleri kurun:
+2. Install the required packages:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Uygulamayı başlatın:
+3. Start the application:
    ```bash
    python -m streamlit run app.py
    ```
-   (`streamlit` komutu sisteminizde doğrudan tanımlıysa `streamlit run app.py` şeklinde de çalıştırabilirsiniz.)
+   (If `streamlit` is already on your system PATH, `streamlit run app.py` also works.)
 
-4. Tarayıcıda açılan `http://localhost:8501` adresinden uygulamayı kullanabilirsiniz.
+4. Open `http://localhost:8501` in your browser.
 
-## Yapay Zeka Kullanım Süreci
+## AI Usage Process
 
-Bu projeyi geliştirirken Google Antigravity aracından yararlandım. Süreci tek adımda çıktı almak yerine parça parça ilerleterek yönettim:
+I used Google Antigravity while building this project, breaking the work into small steps rather than generating everything at once:
 
-1. **Planlama ve Veri Yapısı:** İlk aşamada harita tabanlı çiftlik bulma fikrini ve köylerden ürün alıp şehre ulaştıran yerel dağıtıcı modelini netleştirdim. Veritabanı kurulumu yerine JSON dosyalarıyla çalışmaya karar verip `ciftlikler.json` ve `distributorler.json` dosyalarını hazırladım.
-2. **Algoritmalar (`logic.py`):** Şehirde ürün bulunmadığında başka bölgeleri gösterme, et/süt ürünleri için soğuk zincir kontrolü, fiyat hesaplama ve randevu/sipariş bildirimlerini doğru hesaba yönlendirme fonksiyonlarını temel döngü ve koşul yapılarıyla yazdım.
-3. **Arayüz ve Harita (`app.py`):** Folium harita pinleriyle sağdaki detay kartının eşzamanlı güncellenmesini, müşteri yorumları alanını, Üreticiler vitrinini, sepet akışını ve açık/koyu tema geçişini düzenledim.
-4. **Test ve Hata Ayıklama:** Koyu temada yazıların okunmaması, aktif buton kenarlıkları, kırık görsel linkleri ve rol bildirimlerinin gizliliği gibi sorunları adım adım test ederek düzelttim.
+1. **Planning and Data Design:** I defined the core map-based matching idea and the local village distributor workflow, then chose JSON files over a full SQL database and created `ciftlikler.json` and `distributorler.json`.
+2. **Core Logic (`logic.py`):** I implemented the region fallback search, cold-chain check for meat and dairy, price calculation, and notification routing functions using basic Python loops, dictionaries, and conditionals.
+3. **UI and Map Integration (`app.py`):** I connected Folium map pin clicks with the right-hand farm detail panel, added the customer reviews section, built the Producers showcase and cart flow, and added Light/Dark mode support.
+4. **Testing and Fixes:** I tested and fixed text contrast issues in dark mode, active button focus borders, broken image links, and role-based notification privacy step by step.
