@@ -1,8 +1,14 @@
 # Şeffaf Toprak
 
+![Python](https://img.shields.io/badge/Python-3.10+-2F4532?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-A65D37?style=flat-square&logo=streamlit&logoColor=white)
+![Folium](https://img.shields.io/badge/Folium-Interactive%20Map-3F6434?style=flat-square&logo=leaflet&logoColor=white)
+
 My term project for the Introduction to Programming (`Programlamaya Giriş`) course at Sakarya University.
 
 Şeffaf Toprak is a Python and map-based web application that connects small village farmers who use natural production methods with consumers looking for clean food, as well as local distributors who source products directly from those villages.
+
+![Şeffaf Toprak Walkthrough](docs/demo.gif)
 
 ## Student Information
 
@@ -18,6 +24,18 @@ I built this application to bring these sides together on a single map:
 1. Consumers can easily find natural producers in their own city through an interactive map and farm cards.
 2. When a selected product is not grown in the user's city, the screen does not stay empty. Instead, the system automatically shows farms in the regions where that product is produced.
 3. For perishable goods such as meat, milk, and dairy products, only local distributors with cold-chain support are matched.
+
+## Screenshots
+
+| Interactive Map (Light Mode) | Interactive Map (Dark Mode) |
+| :---: | :---: |
+| ![Interactive Map Light](docs/map-light.png) | ![Interactive Map Dark](docs/map-dark.png) |
+| **Producers Showcase (`Üreticiler`)** | **Producer & Distributor Portal** |
+| ![Producers Showcase](docs/producers.png) | ![Auth Portal](docs/auth.png) |
+
+**Filtered Farm Cards & Customer Reviews**
+
+![Farm Cards and Reviews](docs/reviews.png)
 
 ## Main Features
 
@@ -49,6 +67,13 @@ seffaf-toprak/
 │   ├── bildirimler.json      # Producer appointment and distributor order records
 │   ├── ciftlikler.json       # Data, coordinates, products, and reviews for 15 farms
 │   └── distributorler.json   # Routes and vehicle details for 8 local village distributors
+├── docs/
+│   ├── demo.gif              # Animated walkthrough for README
+│   ├── map-light.png         # Map screen (Light Mode)
+│   ├── map-dark.png          # Map screen (Dark Mode)
+│   ├── producers.png         # Producers showcase grid
+│   ├── auth.png              # Split-screen Producer / Distributor login
+│   └── reviews.png           # Below-map farm cards and customer reviews
 ├── app.py                    # Streamlit UI, map rendering, and page navigation
 ├── logic.py                  # Filtering, pricing, and notification routing functions
 ├── requirements.txt          # Required Python packages
