@@ -1,0 +1,412 @@
+[
+  {
+    "id": 1,
+    "ad": "Sakarya & Marmara Köy Tedarikçisi",
+    "aktif_sehirler": [
+      "Sakarya",
+      "Kocaeli",
+      "İstanbul",
+      "Bursa"
+    ],
+    "satis_sehirleri": [
+      "Sakarya",
+      "Kocaeli",
+      "İstanbul",
+      "Bursa"
+    ],
+    "ulasabildigi_koyler": [
+      "Sapanca",
+      "Akyazı",
+      "Karasu",
+      "Geyve",
+      "Kandıra",
+      "Gürsu",
+      "Karacabey"
+    ],
+    "tedarik_koyleri": [
+      "Sapanca",
+      "Akyazı",
+      "Karasu",
+      "Geyve",
+      "Kandıra",
+      "Gürsu",
+      "Karacabey"
+    ],
+    "soguk_zincir": true,
+    "teslimat_gunleri": "Salı, Perşembe ve Cumartesi",
+    "tahmini_ucret": "75 ₺",
+    "hizmet_payi_yuzde": 10,
+    "arac_tipi": "+4°C Soğuk Muhafazalı Tedarik Aracı",
+    "tedarik_modeli": "Köyden Bizzat Alım • +4°C Soğuk Muhafazalı Teslimat",
+    "telefon": "0 (264) 444 01 54"
+  },
+  {
+    "id": 2,
+    "ad": "Marmara Bereket Sepeti Dağıtıcısı",
+    "aktif_sehirler": [
+      "Sakarya",
+      "Kocaeli",
+      "İstanbul",
+      "Bursa",
+      "Balıkesir"
+    ],
+    "satis_sehirleri": [
+      "Sakarya",
+      "Kocaeli",
+      "İstanbul",
+      "Bursa",
+      "Balıkesir"
+    ],
+    "ulasabildigi_koyler": [
+      "Sapanca",
+      "Akyazı",
+      "Karasu",
+      "Geyve",
+      "Kandıra",
+      "Gürsu",
+      "Karacabey",
+      "Manyas"
+    ],
+    "tedarik_koyleri": [
+      "Sapanca",
+      "Akyazı",
+      "Karasu",
+      "Geyve",
+      "Kandıra",
+      "Gürsu",
+      "Karacabey",
+      "Manyas"
+    ],
+    "soguk_zincir": false,
+    "teslimat_gunleri": "Pazartesi, Çarşamba ve Cuma",
+    "tahmini_ucret": "55 ₺",
+    "hizmet_payi_yuzde": 10,
+    "arac_tipi": "Havalandırmalı Sebze-Meyve Tedarik Kasası",
+    "tedarik_modeli": "Bahçe ve Köyden Doğrudan Tedarik • Doğal Kasalı Teslimat",
+    "telefon": "0 (264) 444 02 41"
+  },
+  {
+    "id": 3,
+    "ad": "Anadolu Doğal Gıda Tedarik Ağı",
+    "aktif_sehirler": [
+      "Sakarya",
+      "İstanbul",
+      "Kocaeli",
+      "Bursa",
+      "Ankara",
+      "İzmir",
+      "Antalya",
+      "Mersin",
+      "Aydın",
+      "Balıkesir",
+      "Trabzon"
+    ],
+    "satis_sehirleri": [
+      "Sakarya",
+      "İstanbul",
+      "Kocaeli",
+      "Bursa",
+      "Ankara",
+      "İzmir",
+      "Antalya",
+      "Mersin",
+      "Aydın",
+      "Balıkesir",
+      "Trabzon"
+    ],
+    "ulasabildigi_koyler": [
+      "Sapanca",
+      "Akyazı",
+      "Karasu",
+      "Geyve",
+      "Finike",
+      "Elmalı",
+      "Erdemli",
+      "Çamlıyayla",
+      "Germencik",
+      "Bozdoğan",
+      "Gürsu",
+      "Karacabey",
+      "Kandıra",
+      "Manyas",
+      "Tonya"
+    ],
+    "tedarik_koyleri": [
+      "Sapanca",
+      "Akyazı",
+      "Karasu",
+      "Geyve",
+      "Finike",
+      "Elmalı",
+      "Erdemli",
+      "Çamlıyayla",
+      "Germencik",
+      "Bozdoğan",
+      "Gürsu",
+      "Karacabey",
+      "Kandıra",
+      "Manyas",
+      "Tonya"
+    ],
+    "soguk_zincir": true,
+    "teslimat_gunleri": "Çarşamba ve Cumartesi",
+    "tahmini_ucret": "135 ₺",
+    "hizmet_payi_yuzde": 15,
+    "arac_tipi": "Çift Bölmeli (-18°C / +4°C) Soğuk Zincir Tedarik Aracı",
+    "tedarik_modeli": "Üreticiden Bizzat Satın Alım • +4°C Soğuk Zincir Teslimat",
+    "telefon": "0 (850) 444 03 81"
+  },
+  {
+    "id": 4,
+    "ad": "Akdeniz Bahçe & Narenciye Dağıtıcısı",
+    "aktif_sehirler": [
+      "Antalya",
+      "Mersin",
+      "Sakarya",
+      "İstanbul",
+      "Kocaeli",
+      "Ankara",
+      "Bursa",
+      "İzmir"
+    ],
+    "satis_sehirleri": [
+      "Antalya",
+      "Mersin",
+      "Sakarya",
+      "İstanbul",
+      "Kocaeli",
+      "Ankara",
+      "Bursa",
+      "İzmir"
+    ],
+    "ulasabildigi_koyler": [
+      "Finike",
+      "Elmalı",
+      "Erdemli",
+      "Çamlıyayla",
+      "Geyve",
+      "Gürsu"
+    ],
+    "tedarik_koyleri": [
+      "Finike",
+      "Elmalı",
+      "Erdemli",
+      "Çamlıyayla",
+      "Geyve",
+      "Gürsu"
+    ],
+    "soguk_zincir": false,
+    "teslimat_gunleri": "Salı ve Cuma",
+    "tahmini_ucret": "90 ₺",
+    "hizmet_payi_yuzde": 12,
+    "arac_tipi": "Narenciye Kasalı Havalandırmalı Bahçe Aracı",
+    "tedarik_modeli": "Narenciye Bahçelerinden Doğrudan Alım ve Satış",
+    "telefon": "0 (242) 444 04 07"
+  },
+  {
+    "id": 5,
+    "ad": "Toros-Marmara Yayla Ürünleri Tedarikçisi",
+    "aktif_sehirler": [
+      "Antalya",
+      "Mersin",
+      "Aydın",
+      "Sakarya",
+      "Kocaeli",
+      "İstanbul",
+      "Ankara",
+      "İzmir"
+    ],
+    "satis_sehirleri": [
+      "Antalya",
+      "Mersin",
+      "Aydın",
+      "Sakarya",
+      "Kocaeli",
+      "İstanbul",
+      "Ankara",
+      "İzmir"
+    ],
+    "ulasabildigi_koyler": [
+      "Finike",
+      "Elmalı",
+      "Erdemli",
+      "Çamlıyayla",
+      "Germencik",
+      "Bozdoğan",
+      "Sapanca",
+      "Akyazı"
+    ],
+    "tedarik_koyleri": [
+      "Finike",
+      "Elmalı",
+      "Erdemli",
+      "Çamlıyayla",
+      "Germencik",
+      "Bozdoğan",
+      "Sapanca",
+      "Akyazı"
+    ],
+    "soguk_zincir": true,
+    "teslimat_gunleri": "Perşembe ve Pazar",
+    "tahmini_ucret": "120 ₺",
+    "hizmet_payi_yuzde": 12,
+    "arac_tipi": "+2°C / +4°C Isı Sensörlü Yayla Tedarik Aracı",
+    "tedarik_modeli": "Yayla Mandıralarından Bizzat Tedarik • +4°C Soğuk Muhafaza",
+    "telefon": "0 (324) 444 05 33"
+  },
+  {
+    "id": 6,
+    "ad": "Ege Doğal Bağ & Köy Dağıtıcısı",
+    "aktif_sehirler": [
+      "Aydın",
+      "İzmir",
+      "Balıkesir",
+      "Bursa",
+      "İstanbul",
+      "Kocaeli",
+      "Sakarya"
+    ],
+    "satis_sehirleri": [
+      "Aydın",
+      "İzmir",
+      "Balıkesir",
+      "Bursa",
+      "İstanbul",
+      "Kocaeli",
+      "Sakarya"
+    ],
+    "ulasabildigi_koyler": [
+      "Germencik",
+      "Bozdoğan",
+      "Manyas",
+      "Gürsu",
+      "Karacabey",
+      "Geyve"
+    ],
+    "tedarik_koyleri": [
+      "Germencik",
+      "Bozdoğan",
+      "Manyas",
+      "Gürsu",
+      "Karacabey",
+      "Geyve"
+    ],
+    "soguk_zincir": false,
+    "teslimat_gunleri": "Çarşamba ve Cumartesi",
+    "tahmini_ucret": "85 ₺",
+    "hizmet_payi_yuzde": 12,
+    "arac_tipi": "Kuru Meyve ve Taze Sebze Tedarik Aracı",
+    "tedarik_modeli": "Ege Köylerinden Doğrudan Ürün Alımı ve Satışı",
+    "telefon": "0 (256) 444 06 09"
+  },
+  {
+    "id": 7,
+    "ad": "Karadeniz Yayla Mandıra Dağıtıcısı",
+    "aktif_sehirler": [
+      "Trabzon",
+      "Sakarya",
+      "Kocaeli",
+      "İstanbul",
+      "Ankara"
+    ],
+    "satis_sehirleri": [
+      "Trabzon",
+      "Sakarya",
+      "Kocaeli",
+      "İstanbul",
+      "Ankara"
+    ],
+    "ulasabildigi_koyler": [
+      "Tonya",
+      "Karasu",
+      "Akyazı",
+      "Sapanca",
+      "Kandıra"
+    ],
+    "tedarik_koyleri": [
+      "Tonya",
+      "Karasu",
+      "Akyazı",
+      "Sapanca",
+      "Kandıra"
+    ],
+    "soguk_zincir": true,
+    "teslimat_gunleri": "Cuma",
+    "tahmini_ucret": "125 ₺",
+    "hizmet_payi_yuzde": 15,
+    "arac_tipi": "+4°C Yayla Mandıra Soğuk Muhafaza Aracı",
+    "tedarik_modeli": "Yayla Üreticisinden Bizzat Alım • +4°C Soğuk Muhafaza",
+    "telefon": "0 (462) 444 07 61"
+  },
+  {
+    "id": 8,
+    "ad": "Bereketli Topraklar Köy Ürünleri Dağıtıcısı",
+    "aktif_sehirler": [
+      "Sakarya",
+      "İstanbul",
+      "Kocaeli",
+      "Bursa",
+      "Ankara",
+      "İzmir",
+      "Antalya",
+      "Mersin",
+      "Aydın",
+      "Balıkesir",
+      "Trabzon"
+    ],
+    "satis_sehirleri": [
+      "Sakarya",
+      "İstanbul",
+      "Kocaeli",
+      "Bursa",
+      "Ankara",
+      "İzmir",
+      "Antalya",
+      "Mersin",
+      "Aydın",
+      "Balıkesir",
+      "Trabzon"
+    ],
+    "ulasabildigi_koyler": [
+      "Sapanca",
+      "Akyazı",
+      "Karasu",
+      "Geyve",
+      "Finike",
+      "Elmalı",
+      "Erdemli",
+      "Çamlıyayla",
+      "Germencik",
+      "Bozdoğan",
+      "Gürsu",
+      "Karacabey",
+      "Kandıra",
+      "Manyas",
+      "Tonya"
+    ],
+    "tedarik_koyleri": [
+      "Sapanca",
+      "Akyazı",
+      "Karasu",
+      "Geyve",
+      "Finike",
+      "Elmalı",
+      "Erdemli",
+      "Çamlıyayla",
+      "Germencik",
+      "Bozdoğan",
+      "Gürsu",
+      "Karacabey",
+      "Kandıra",
+      "Manyas",
+      "Tonya"
+    ],
+    "soguk_zincir": false,
+    "teslimat_gunleri": "Pazartesi ve Perşembe",
+    "tahmini_ucret": "80 ₺",
+    "hizmet_payi_yuzde": 10,
+    "arac_tipi": "Doğal Kuru Gıda ve Meyve Tedarik Aracı",
+    "tedarik_modeli": "Anadolu Köylerinden Doğrudan Tedarik ve Satış",
+    "telefon": "0 (850) 444 08 99"
+  }
+]

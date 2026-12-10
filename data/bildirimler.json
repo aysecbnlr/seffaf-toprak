@@ -1,0 +1,76 @@
+[
+  {
+    "id": 1,
+    "siparis_no": "ST-2026-1001",
+    "tarih_damgasi": "08.12.2026 14:20",
+    "alici_tipi": "uretici",
+    "alici_adi": "Akbaş Doğal Besi ve Süt Çiftliği",
+    "musteri_adi": "Mehmet Demir",
+    "musteri_telefon": "0 (532) 411 22 33",
+    "urunler": [
+      "2 kg Dana Eti",
+      "1 kg Tereyağı"
+    ],
+    "kaynak_ciftlikler": [
+      "Akbaş Doğal Besi ve Süt Çiftliği (Sapanca, Sakarya)"
+    ],
+    "tedarik_listesi": [
+      "Akbaş Doğal Besi ve Süt Çiftliği (Sapanca / Sakarya): 2 kg Dana Eti, 1 kg Tereyağı"
+    ],
+    "uretici_tutari": 1500,
+    "dagitici_farki": 0,
+    "toplam_tutar": 1500,
+    "gelme_tarihi_saati": "10.12.2026 • 13:00 - 15:00",
+    "teslimat_adresi": "",
+    "okundu": true
+  },
+  {
+    "id": 2,
+    "siparis_no": "ST-2026-1002",
+    "tarih_damgasi": "08.12.2026 16:05",
+    "alici_tipi": "distributor",
+    "alici_adi": "Sakarya & Marmara Köy Tedarikçisi",
+    "musteri_adi": "Zeynep Arslan",
+    "musteri_telefon": "0 (544) 320 19 80",
+    "urunler": [
+      "3 L Manda Sütü (Acelle Yaylası Mandıra ve Köy Çiftliği)",
+      "1 kg Kaymak (Acelle Yaylası Mandıra ve Köy Çiftliği)"
+    ],
+    "kaynak_ciftlikler": [
+      "Acelle Yaylası Mandıra ve Köy Çiftliği (Akyazı, Sakarya)"
+    ],
+    "tedarik_listesi": [
+      "Acelle Yaylası Mandıra ve Köy Çiftliği (Akyazı / Sakarya) üreticisinden: 3 L Manda Sütü, 1 kg Kaymak"
+    ],
+    "uretici_tutari": 624,
+    "dagitici_farki": 75,
+    "toplam_tutar": 699,
+    "gelme_tarihi_saati": "",
+    "teslimat_adresi": "Kemalpaşa Mah. Üniversite Cad. No: 18, Serdivan / Sakarya",
+    "okundu": true
+  },
+  {
+    "id": 3,
+    "siparis_no": "ST-2026-1003",
+    "tarih_damgasi": "09.12.2026 15:33",
+    "alici_tipi": "distributor",
+    "alici_adi": "Sakarya & Marmara Köy Tedarikçisi",
+    "musteri_adi": "agagawgawaw",
+    "musteri_telefon": "151241241242",
+    "urunler": [
+      "1 L Manda Sütü (Acelle Yaylası Mandıra ve Köy Çiftliği)"
+    ],
+    "kaynak_ciftlikler": [
+      "Acelle Yaylası Mandıra ve Köy Çiftliği (Akyazı / Sakarya)"
+    ],
+    "tedarik_listesi": [
+      "Acelle Yaylası Mandıra ve Köy Çiftliği (Akyazı / Sakarya) üreticisinden: 1 L Manda Sütü"
+    ],
+    "uretici_tutari": 78,
+    "dagitici_farki": 75,
+    "toplam_tutar": 153,
+    "gelme_tarihi_saati": "",
+    "teslimat_adresi": "awagfawga",
+    "okundu": false
+  }
+]

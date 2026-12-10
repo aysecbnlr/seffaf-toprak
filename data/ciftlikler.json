@@ -1,0 +1,588 @@
+[
+  {
+    "id": 1,
+    "ad": "Akbaş Doğal Besi ve Süt Çiftliği",
+    "sehir": "Sakarya",
+    "ilce": "Sapanca",
+    "enlem": 40.6914,
+    "boylam": 30.2673,
+    "hikaye": "Sapanca eteklerindeki yeşil meralarda üç kuşaktır ailemizle hayvancılık yapıyoruz. Hayvanlarımızı kapalı ahırlarda değil, yılın büyük bölümünde açık merada doğal otlarla besliyoruz.",
+    "uretim_yontemi": "GDO'suz Yem, Açık Mera Hayvancılığı, Antibiyotiksiz Besi",
+    "urunler": [
+      "Dana Eti",
+      "Koyun Eti",
+      "Kuzu Eti",
+      "İnek Sütü",
+      "Tereyağı",
+      "Yoğurt"
+    ],
+    "acik_adres": "Yanık Mahallesi, Mimar Sinan Caddesi No: 42, Sapanca / Sakarya",
+    "ziyaret_saatleri": "Hafta içi ve Cumartesi: 08:30 - 18:00",
+    "telefon": "0 (264) 555 01 14",
+    "gorsel": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.9,
+    "kategori_ozeti": "Et ve Süt Ürünleri",
+    "yorumlar": [
+      {
+        "kullanici": "Merve K.",
+        "puan": 5,
+        "tarih": "28 Kasım 2026",
+        "yorum": "Sapanca'dan aldığımız dana eti ve yayık tereyağı gerçekten çok temiz kokusuzdu. Hayvanların açık merada beslendiği lezzetinden hemen anlaşılıyor."
+      },
+      {
+        "kullanici": "Emre T.",
+        "puan": 5,
+        "tarih": "14 Kasım 2026",
+        "yorum": "Çiftliği hafta sonu bizzat ziyaret ettik, aile çok güler yüzlüydü. Yoğurdu ve günlük inek sütü artık haftalık rutinimiz oldu."
+      },
+      {
+        "kullanici": "Selin A.",
+        "puan": 5,
+        "tarih": "30 Ekim 2026",
+        "yorum": "Kuzu eti lokum gibiydi. Dağıtıcı üzerinden sipariş verdik, soğuk zincirle tam vaktinde ulaştı."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "ad": "Acelle Yaylası Mandıra ve Köy Çiftliği",
+    "sehir": "Sakarya",
+    "ilce": "Akyazı",
+    "enlem": 40.6852,
+    "boylam": 30.6244,
+    "hikaye": "Akyazı'nın serin yayla suyunu içen mandalarımız ve gezen köy tavuklarımızla tamamen katkısız süt ürünleri hazırlıyoruz. Sabah sağılan sütümüzü aynı gün içinde geleneksel yöntemlerle işliyoruz.",
+    "uretim_yontemi": "Serbest Gezen, Şirden Mayalı Geleneksel Üretim, Katkısız",
+    "urunler": [
+      "İnek Eti",
+      "Köy Tavuğu",
+      "Manda Sütü",
+      "İnek Sütü",
+      "Kaymak",
+      "Köy Peyniri",
+      "Lor"
+    ],
+    "acik_adres": "Kuzuluk Orta Mahalle, Yayla Yolu Sokak No: 18, Akyazı / Sakarya",
+    "ziyaret_saatleri": "Her gün: 09:00 - 17:30",
+    "telefon": "0 (264) 555 02 28",
+    "gorsel": "https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.8,
+    "kategori_ozeti": "Mandıra & Köy Tavuğu",
+    "yorumlar": [
+      {
+        "kullanici": "Zeynep Y.",
+        "puan": 5,
+        "tarih": "1 Aralık 2026",
+        "yorum": "Manda kaymağı ve şirden mayalı köy peyniri tek kelimeyle şahane. Çocuklar için güvenle manda sütü alıyoruz."
+      },
+      {
+        "kullanici": "Hakan D.",
+        "puan": 5,
+        "tarih": "19 Kasım 2026",
+        "yorum": "Gezen köy tavuğu suyunun lezzeti market tavuklarıyla kıyaslanmaz bile. Çok temiz hazırlanmıştı."
+      },
+      {
+        "kullanici": "Burcu S.",
+        "puan": 4,
+        "tarih": "4 Kasım 2026",
+        "yorum": "Lor peyniri çok taze ve tuzsuz, kahvaltıda bayılarak yedik. Teslimat günü biraz yoğunluk vardı ama özenliydi."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "ad": "Poyrazlar Karasu Fındık ve Ceviz Bahçesi",
+    "sehir": "Sakarya",
+    "ilce": "Karasu",
+    "enlem": 41.0975,
+    "boylam": 30.6917,
+    "hikaye": "Karasu'nun nemli Karadeniz ikliminde dedemizin diktiği fındık ocaklarını kimyasal ot ilacı kullanmadan koruyoruz. Bahçemizin alt taraflarındaki verimli topraklarda ise kışlık patates ve soğan yetiştiriyoruz.",
+    "uretim_yontemi": "Kimyasal İlaçsız Tarım, Güneşte Doğal Kurutma, İyi Tarım",
+    "urunler": [
+      "Fındık",
+      "Ceviz",
+      "Patates",
+      "Soğan"
+    ],
+    "acik_adres": "Kuyumculu Köyü, Fındıklık Mevkii Küme Evleri No: 7, Karasu / Sakarya",
+    "ziyaret_saatleri": "Salı - Pazar: 09:00 - 18:00",
+    "telefon": "0 (264) 555 03 45",
+    "gorsel": "https://images.unsplash.com/photo-1524593656068-fbac72624bb0?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.9,
+    "kategori_ozeti": "Fındık, Ceviz & Sebze",
+    "yorumlar": [
+      {
+        "kullanici": "Ahmet B.",
+        "puan": 5,
+        "tarih": "25 Kasım 2026",
+        "yorum": "Güneşte kurutulmuş kabuklu fındıkların hepsi dolgun ve çıtır çıktı, içinde hiç çürük yoktu."
+      },
+      {
+        "kullanici": "Derya Ç.",
+        "puan": 5,
+        "tarih": "9 Kasım 2026",
+        "yorum": "Karasu cevizleri ve kışlık patateslerden aldık. Patateslerin toprağı ve tadı eski köy mahsullerini hatırlatıyor."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "ad": "Geyve Bereket Vadisi Sebze ve Meyve Çiftliği",
+    "sehir": "Sakarya",
+    "ilce": "Geyve",
+    "enlem": 40.5086,
+    "boylam": 30.2925,
+    "hikaye": "Sakarya Nehri'nin bereketli alüvyon topraklarında atalık tohumlarla mevsimlik sebze ve meyve üretiyoruz. Ürünlerimizi dalından tam olgunlaştığında toplayıp doğrudan sofralara ulaştırıyoruz.",
+    "uretim_yontemi": "Atalık Tohum, Kompost Gübreleme, İlaç Kalıntısız Üretim",
+    "urunler": [
+      "Elma",
+      "Armut",
+      "Çilek",
+      "Domates",
+      "Salatalık",
+      "Biber",
+      "Yeşillikler"
+    ],
+    "acik_adres": "Alifuatpaşa Mahallesi, Bağlarbaşı Caddesi No: 31, Geyve / Sakarya",
+    "ziyaret_saatleri": "Hafta içi ve Cumartesi: 08:00 - 18:30",
+    "telefon": "0 (264) 555 04 62",
+    "gorsel": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.8,
+    "kategori_ozeti": "Doğal Sebze & Meyve",
+    "yorumlar": [
+      {
+        "kullanici": "Canan E.",
+        "puan": 5,
+        "tarih": "2 Aralık 2026",
+        "yorum": "Atalık tohum domateslerin ve yeşil biberlerin kokusu mutfağı sardı. İlaç kalıntısız olması içimizi çok rahatlattı."
+      },
+      {
+        "kullanici": "Murat G.",
+        "puan": 5,
+        "tarih": "16 Kasım 2026",
+        "yorum": "Elma ve armutları doğrudan Geyve'deki bahçeden teslim aldık, dalından yeni koparıldığı belliydi."
+      },
+      {
+        "kullanici": "İrem N.",
+        "puan": 4,
+        "tarih": "2 Kasım 2026",
+        "yorum": "Yeşillikler oldukça diri ve temiz geldi. Mevsim sebzelerini buradan takip etmeye devam edeceğiz."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "ad": "Finike Altın Dal Narenciye Bahçesi",
+    "sehir": "Antalya",
+    "ilce": "Finike",
+    "enlem": 36.2975,
+    "boylam": 30.1472,
+    "hikaye": "Akdeniz güneşiyle olgunlaşan coğrafi işaretli Finike portakallarımızı mumlama ve sarartma işlemi yapmadan dalından kesiyoruz. Kabuklarını bile güvenle kullanabileceğiniz temiz narenciye üretiyoruz.",
+    "uretim_yontemi": "Mumsuz ve Sarartmasız Doğal Hasat, Damla Sulama",
+    "urunler": [
+      "Portakal",
+      "Limon"
+    ],
+    "acik_adres": "Turunçova Mahallesi, Portakal Bahçeleri Sokak No: 12, Finike / Antalya",
+    "ziyaret_saatleri": "Hafta içi: 09:00 - 17:00",
+    "telefon": "0 (242) 555 05 19",
+    "gorsel": "https://images.unsplash.com/photo-1669139330576-1af5417a4da9?auto=format&fit=crop&w=800&q=80",
+    "puan": 5.0,
+    "kategori_ozeti": "Finike Portakal & Limon",
+    "yorumlar": [
+      {
+        "kullanici": "Oğuzhan M.",
+        "puan": 5,
+        "tarih": "4 Aralık 2026",
+        "yorum": "Kabuğunda mum olmadığı için portakal kabuğu reçeli bile yaptık. Suyu bol, şekeri tam yerinde gerçek Finike portakalı."
+      },
+      {
+        "kullanici": "Elif R.",
+        "puan": 5,
+        "tarih": "22 Kasım 2026",
+        "yorum": "Antalya'dan Sakarya'ya yerel dağıtıcı aracılığıyla sorunsuz geldi. Limonların kokusu kutuyu açar açmaz hissediliyor."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "ad": "Elmalı Toros Yayla ve Sera Çiftliği",
+    "sehir": "Antalya",
+    "ilce": "Elmalı",
+    "enlem": 36.7358,
+    "boylam": 29.9175,
+    "hikaye": "Toros Dağları'nın yüksek rakımlı yaylasında hem yerli kıl keçisi yetiştiriyor hem de doğal gübreli sebze bahçelerimizi işletiyoruz. Temiz hava ve soğuk kaynak suyu ürünlerimizde lezzet farkı yaratır.",
+    "uretim_yontemi": "Yayla Meraları, Hayvan Gübreli Doğal Tarım, Hormonsuz",
+    "urunler": [
+      "Keçi Eti",
+      "Keçi Sütü",
+      "Domates",
+      "Biber",
+      "Patlıcan",
+      "Salatalık"
+    ],
+    "acik_adres": "Gölova Mahallesi, Yayla Küme Evleri No: 24, Elmalı / Antalya",
+    "ziyaret_saatleri": "Cumartesi dahil her gün: 08:30 - 17:30",
+    "telefon": "0 (242) 555 06 83",
+    "gorsel": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.8,
+    "kategori_ozeti": "Keçi Ürünleri & Sebze",
+    "yorumlar": [
+      {
+        "kullanici": "Serkan K.",
+        "puan": 5,
+        "tarih": "27 Kasım 2026",
+        "yorum": "Yayla keçi sütü çok hafif, hiç ağır kokmuyor. Bebeğimiz için düzenli sipariş veriyoruz."
+      },
+      {
+        "kullanici": "Pınar Ö.",
+        "puan": 5,
+        "tarih": "11 Kasım 2026",
+        "yorum": "Elmalı'nın serin yaylasından gelen domates ve patlıcanların lezzeti bambaşka. Paketleme özenliydi."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "ad": "Erdemli Güneşli Bahçe Narenciye Çiftliği",
+    "sehir": "Mersin",
+    "ilce": "Erdemli",
+    "enlem": 36.6050,
+    "boylam": 34.3083,
+    "hikaye": "Mersin Erdemli'nin denize bakan yamaçlarında kokulu limonlarımızı ve erkenci çileklerimizi aile emeğimizle büyütüyoruz. Sipariş geldiği sabah hasat yaparak tazeliği koruyoruz.",
+    "uretim_yontemi": "Biyolojik Mücadele, Organik Mineral Gübreleme",
+    "urunler": [
+      "Limon",
+      "Portakal",
+      "Çilek",
+      "Yeşillikler"
+    ],
+    "acik_adres": "Kocahasanlı Mahallesi, Limonluk Caddesi No: 55, Erdemli / Mersin",
+    "ziyaret_saatleri": "Hafta içi ve Cumartesi: 08:00 - 17:00",
+    "telefon": "0 (324) 555 07 31",
+    "gorsel": "https://images.unsplash.com/photo-1671417481292-3f0e8b267bca?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.9,
+    "kategori_ozeti": "Narenciye & Çilek",
+    "yorumlar": [
+      {
+        "kullanici": "Büşra V.",
+        "puan": 5,
+        "tarih": "3 Aralık 2026",
+        "yorum": "Kokulu Erdemli limonları ve mis gibi çilekler aynı gün hasat edilip gönderildi, tazeliği harikaydı."
+      },
+      {
+        "kullanici": "Kaan Ö.",
+        "puan": 5,
+        "tarih": "18 Kasım 2026",
+        "yorum": "Sipariş sabahı dalından kesildiği için yaprakları bile capcanlıydı. Kesinlikle tavsiye ederim."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "ad": "Çamlıyayla Yörük Obası Keçi ve Koyun Çiftliği",
+    "sehir": "Mersin",
+    "ilce": "Çamlıyayla",
+    "enlem": 37.1667,
+    "boylam": 34.6000,
+    "hikaye": "Yörük kültüründen gelen sürü yönetimiyle keçi ve koyunlarımızı Toros kekikleriyle besliyoruz. Sütümüzü günlük soğutup doğal tereyağı ve köy peyniri olarak tüketiciye sunuyoruz.",
+    "uretim_yontemi": "Kekik Meralı Doğal Otlatma, Katkısız Yayla Mandırası",
+    "urunler": [
+      "Keçi Eti",
+      "Koyun Eti",
+      "Keçi Sütü",
+      "Koyun Sütü",
+      "Köy Peyniri",
+      "Tereyağı"
+    ],
+    "acik_adres": "Sebil Mahallesi, Yörük Pınarı Mevkii No: 9, Çamlıyayla / Mersin",
+    "ziyaret_saatleri": "Her gün: 09:00 - 17:00",
+    "telefon": "0 (324) 555 08 44",
+    "gorsel": "https://images.unsplash.com/photo-1484557985045-edf25e08da73?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.9,
+    "kategori_ozeti": "Yörük Mandıra & Besi",
+    "yorumlar": [
+      {
+        "kullanici": "Fatma Z.",
+        "puan": 5,
+        "tarih": "29 Kasım 2026",
+        "yorum": "Kekik meralarında otlayan hayvanların sütü peynire muhteşem bir aroma vermiş. Köy peyniri favorimiz."
+      },
+      {
+        "kullanici": "Tarik U.",
+        "puan": 5,
+        "tarih": "12 Kasım 2026",
+        "yorum": "Keçi eti ve tereyağı aldık, doğal yayla mandırası kalitesini sonuna kadar hissediyorsunuz."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "ad": "Germencik Dağ İnciri ve Bağ Evi",
+    "sehir": "Aydın",
+    "ilce": "Germencik",
+    "enlem": 37.8714,
+    "boylam": 27.6028,
+    "hikaye": "Aydın'ın yüksek dağ köylerinde sarılop incirlerimizi kendi haline bırakarak dalında ballanmasını bekliyoruz. Bandırma veya kükürt işlemi olmadan tamamen güneş enerjisiyle kurutuyoruz.",
+    "uretim_yontemi": "Kükürtsüz Doğal Kurutma, Susuz Tarım, Aile İşletmesi",
+    "urunler": [
+      "İncir",
+      "Üzüm",
+      "Ceviz"
+    ],
+    "acik_adres": "Dağkaraağaç Köyü, İncirlik Yolu No: 15, Germencik / Aydın",
+    "ziyaret_saatleri": "Pazartesi - Cumartesi: 09:00 - 18:00",
+    "telefon": "0 (256) 555 09 12",
+    "gorsel": "https://images.unsplash.com/photo-1563514227147-6d2ff665a6a0?auto=format&fit=crop&w=800&q=80",
+    "puan": 5.0,
+    "kategori_ozeti": "Dağ İnciri & Üzüm",
+    "yorumlar": [
+      {
+        "kullanici": "Nihan L.",
+        "puan": 5,
+        "tarih": "1 Aralık 2026",
+        "yorum": "Kükürtsüz doğal kurutma olduğu renginden ve bal gibi tadından belli. Germencik'in gerçek dağ inciri."
+      },
+      {
+        "kullanici": "Cem P.",
+        "puan": 5,
+        "tarih": "15 Kasım 2026",
+        "yorum": "İncirle beraber aldığımız cevizler de çok iri ve tazeydi. Aile işletmesine emekleri için teşekkürler."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "ad": "Bozdoğan Menderes Doğal Çiftliği",
+    "sehir": "Aydın",
+    "ilce": "Bozdoğan",
+    "enlem": 37.6736,
+    "boylam": 28.3125,
+    "hikaye": "Bozdoğan ovasının temiz sularıyla sulanan bahçemizde yazlık sebzeler yetiştiriyor, mandıramızda ise günlük inek ve koyun sütü işliyoruz. Toprak sağlığını korumak için nöbetleşe ekim uyguluyoruz.",
+    "uretim_yontemi": "Nöbetleşe Ekim, Doğal Mayalama, Küçük Ölçekli Aile Üretimi",
+    "urunler": [
+      "İnek Sütü",
+      "Koyun Sütü",
+      "Köy Peyniri",
+      "Lor",
+      "Yoğurt",
+      "Patlıcan",
+      "Biber"
+    ],
+    "acik_adres": "Alamut Mahallesi, Çay Kenarı Sokak No: 27, Bozdoğan / Aydın",
+    "ziyaret_saatleri": "Hafta içi ve Cumartesi: 08:30 - 17:30",
+    "telefon": "0 (256) 555 10 56",
+    "gorsel": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.8,
+    "kategori_ozeti": "Süt Ürünleri & Sebze",
+    "yorumlar": [
+      {
+        "kullanici": "Seda H.",
+        "puan": 5,
+        "tarih": "24 Kasım 2026",
+        "yorum": "Koyun sütü yoğurdu taş gibi tutmuş, kaymağı kalın ve doğal. Biber ve patlıcanlar da çok lezzetliydi."
+      },
+      {
+        "kullanici": "Volkan Y.",
+        "puan": 5,
+        "tarih": "8 Kasım 2026",
+        "yorum": "Aydın'daki çiftliği yerinden ziyaret edip ürünlerimizi aldık, hijyen ve şeffaflık çok iyiydi."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "ad": "Gürsu Uludağ Eteği Meyve ve Sebze Bahçesi",
+    "sehir": "Bursa",
+    "ilce": "Gürsu",
+    "enlem": 40.2158,
+    "boylam": 29.1889,
+    "hikaye": "Uludağ'ın eteklerinden süzülen kar sularıyla beslenen bahçemizde deveci armudu, elma ve üzüm yetiştiriyoruz. Meyvelerimizin yanında yerel pazarlar için taze sebze üretimi de yapıyoruz.",
+    "uretim_yontemi": "İyi Tarım Uygulamaları, Doğal Kaynak Suyu İle Sulama",
+    "urunler": [
+      "Armut",
+      "Elma",
+      "Çilek",
+      "Üzüm",
+      "Domates",
+      "Patlıcan",
+      "Patates",
+      "Yeşillikler"
+    ],
+    "acik_adres": "Adaköy Mahallesi, Uludağ Eteği Caddesi No: 63, Gürsu / Bursa",
+    "ziyaret_saatleri": "Her gün: 08:00 - 18:30",
+    "telefon": "0 (224) 555 11 78",
+    "gorsel": "https://images.unsplash.com/photo-1727120279660-5c28b8461609?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.9,
+    "kategori_ozeti": "Uludağ Meyve & Sebze",
+    "yorumlar": [
+      {
+        "kullanici": "Deniz İ.",
+        "puan": 5,
+        "tarih": "30 Kasım 2026",
+        "yorum": "Gürsu'nun deveci armutları sulu ve kıtır kıtır geldi. Üzüm ve yeşillikler de çok tazeydi."
+      },
+      {
+        "kullanici": "Eren Ş.",
+        "puan": 5,
+        "tarih": "17 Kasım 2026",
+        "yorum": "İyi tarım prensibiyle üretildiği belli, elmaların kabuğunda hiç mum hissi yoktu."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "ad": "Karacabey Ovaköy Mandıra ve Besi Çiftliği",
+    "sehir": "Bursa",
+    "ilce": "Karacabey",
+    "enlem": 40.2136,
+    "boylam": 28.3611,
+    "hikaye": "Karacabey'in geniş ovalarında yetiştirdiğimiz manda ve ineklerin sütünden eski usul kaşar peyniri ve kaymak üretiyoruz. Kendi tarlamızda ürettiğimiz yonca ve arpa dışında dışarıdan hazır yem almıyoruz.",
+    "uretim_yontemi": "Kendi Üretimi Kaba Yem, GDO'suz Besi, Soğuk Tank Sağım",
+    "urunler": [
+      "Dana Eti",
+      "Kuzu Eti",
+      "Manda Sütü",
+      "İnek Sütü",
+      "Kaşar",
+      "Kaymak",
+      "Tereyağı",
+      "Soğan"
+    ],
+    "acik_adres": "Ovaköy Mahallesi, Haralar Mevkii No: 11, Karacabey / Bursa",
+    "ziyaret_saatleri": "Pazartesi - Cumartesi: 08:30 - 17:30",
+    "telefon": "0 (224) 555 12 90",
+    "gorsel": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.9,
+    "kategori_ozeti": "Et & Geleneksel Mandıra",
+    "yorumlar": [
+      {
+        "kullanici": "Gökhan C.",
+        "puan": 5,
+        "tarih": "2 Aralık 2026",
+        "yorum": "Eski usul kaşar ve manda kaymağı enfesti. Soğuk zincirle teslim edilmesi içimizi rahatlattı."
+      },
+      {
+        "kullanici": "Aslı M.",
+        "puan": 5,
+        "tarih": "20 Kasım 2026",
+        "yorum": "Kendi tarlalarından yem ürettiklerini okuyup sipariş verdik, tereyağının kokusu çocukluğumuzdaki gibi."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "ad": "Kandıra Yeşilköy Doğal Çiftliği",
+    "sehir": "Kocaeli",
+    "ilce": "Kandıra",
+    "enlem": 41.0703,
+    "boylam": 30.1528,
+    "hikaye": "Kandıra'nın yemyeşil tepelerinde özgürce dolaşan köy tavuklarımız ve manda sürülerimizle Marmara bölgesine temiz gıda ulaştırıyoruz. Tüm mandıra ürünlerimiz analiz belgeli ve günlük tazedir.",
+    "uretim_yontemi": "Serbest Gezen Kanatlı, Doğal Çayır Otlatma, Katkısız",
+    "urunler": [
+      "Köy Tavuğu",
+      "Manda Sütü",
+      "İnek Sütü",
+      "Yoğurt",
+      "Kaşar",
+      "Tereyağı",
+      "Fındık"
+    ],
+    "acik_adres": "Babaköy Mahallesi, Yeşilvadi Sokak No: 36, Kandıra / Kocaeli",
+    "ziyaret_saatleri": "Hafta sonu dahil: 09:00 - 18:00",
+    "telefon": "0 (262) 555 13 04",
+    "gorsel": "https://images.unsplash.com/photo-1566527462180-4431f043c85d?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.8,
+    "kategori_ozeti": "Manda Yoğurdu & Tavuk",
+    "yorumlar": [
+      {
+        "kullanici": "Yeliz B.",
+        "puan": 5,
+        "tarih": "3 Aralık 2026",
+        "yorum": "Kandıra manda yoğurdu beklediğimizden bile güzel çıktı. Serbest gezen köy tavuğu da tam istediğimiz gibiydi."
+      },
+      {
+        "kullanici": "Onur K.",
+        "puan": 5,
+        "tarih": "13 Kasım 2026",
+        "yorum": "Babaköy'e gidip yerinden aldık, üreticiler tüm süreci açıkça gösterdi. Güvenle alışveriş yapılabilir."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "ad": "Manyas Kazdağı Doğal Mera Çiftliği",
+    "sehir": "Balıkesir",
+    "ilce": "Manyas",
+    "enlem": 40.0469,
+    "boylam": 27.9700,
+    "hikaye": "Manyas Gölü havzasının zengin bitki örtüsünde büyüyen kıvırcık kuzularımız ve süt sürülerimizle biliniyoruz. Geleneksel taş baskı peynirlerimizi en az 6 ay doğal soğuk mahzenlerde olgunlaştırıyoruz.",
+    "uretim_yontemi": "Kıvırcık Irkı Mera Besiciliği, Doğal Mahzen Olgunlaştırma",
+    "urunler": [
+      "Dana Eti",
+      "Kuzu Eti",
+      "Koyun Sütü",
+      "İnek Sütü",
+      "Kaşar",
+      "Lor",
+      "Köy Peyniri"
+    ],
+    "acik_adres": "Kızık Mahallesi, Göl Kıyısı Yolu No: 19, Manyas / Balıkesir",
+    "ziyaret_saatleri": "Salı - Pazar: 09:00 - 17:30",
+    "telefon": "0 (266) 555 14 22",
+    "gorsel": "https://images.unsplash.com/photo-1791395183081-ce1ecb0e6a03?auto=format&fit=crop&w=800&q=80",
+    "puan": 4.9,
+    "kategori_ozeti": "Mera Eti & Olgun Peynir",
+    "yorumlar": [
+      {
+        "kullanici": "Melis U.",
+        "puan": 5,
+        "tarih": "26 Kasım 2026",
+        "yorum": "Mahzen olgunlaştırmalı kaşar ve kıvırcık kuzu eti muhteşem. Kesinlikle tekrar sipariş vereceğiz."
+      },
+      {
+        "kullanici": "Kerem A.",
+        "puan": 5,
+        "tarih": "6 Kasım 2026",
+        "yorum": "Taş baskı köy peynirinin kıvamı ve lezzeti harika, tuz oranı da tam kararında."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "ad": "Tonya Yayla Tereyağı ve Fındık Çiftliği",
+    "sehir": "Trabzon",
+    "ilce": "Tonya",
+    "enlem": 40.8861,
+    "boylam": 39.2900,
+    "hikaye": "Trabzon Tonya'nın yüksek yaylalarında sarı çiçekli otlarla beslenen yerli ırk ineklerimizden meşhur Tonya tereyağını elde ediyoruz. Hiçbir renklendirici veya bitkisel yağ karışımı kullanmıyoruz.",
+    "uretim_yontemi": "Yüksek Yayla Otu Besiciliği, Ahşap Yayık Tereyağı",
+    "urunler": [
+      "İnek Eti",
+      "İnek Sütü",
+      "Tereyağı",
+      "Kaşar",
+      "Köy Peyniri",
+      "Fındık"
+    ],
+    "acik_adres": "Kalınçam Mahallesi, Kadıralak Yayla Yolu No: 8, Tonya / Trabzon",
+    "ziyaret_saatleri": "Hafta içi ve Cumartesi: 08:30 - 17:00",
+    "telefon": "0 (462) 555 15 67",
+    "gorsel": "https://images.unsplash.com/photo-1759486586658-f665c2c8b17c?auto=format&fit=crop&w=800&q=80",
+    "puan": 5.0,
+    "kategori_ozeti": "Yayla Tereyağı & Fındık",
+    "yorumlar": [
+      {
+        "kullanici": "Sümeyye K.",
+        "puan": 5,
+        "tarih": "4 Aralık 2026",
+        "yorum": "Tonya yayık tereyağının sapsarı rengi ve kokusu her şeyi anlatıyor. Gerçek yayla ürünü arayanlara şiddetle öneririm."
+      },
+      {
+        "kullanici": "Barış T.",
+        "puan": 5,
+        "tarih": "21 Kasım 2026",
+        "yorum": "Tereyağı ve fındık siparişim soğuk muhafazalı dağıtıcıyla taptaze ulaştı. Emeğinize sağlık."
+      }
+    ]
+  }
+]
