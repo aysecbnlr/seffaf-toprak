@@ -30,12 +30,10 @@ I built this application to bring these sides together on a single map:
 | Interactive Map (Light Mode) | Interactive Map (Dark Mode) |
 | :---: | :---: |
 | ![Interactive Map Light](docs/map-light.png) | ![Interactive Map Dark](docs/map-dark.png) |
-| **Producers Showcase (`Üreticiler`)** | **Producer & Distributor Portal** |
-| ![Producers Showcase](docs/producers.png) | ![Auth Portal](docs/auth.png) |
 
-**Filtered Farm Cards & Customer Reviews**
+**Producer & Distributor Portal**
 
-![Farm Cards and Reviews](docs/reviews.png)
+![Auth Portal](docs/auth.png)
 
 ## Main Features
 
@@ -71,9 +69,7 @@ seffaf-toprak/
 │   ├── demo.gif              # Animated walkthrough for README
 │   ├── map-light.png         # Map screen (Light Mode)
 │   ├── map-dark.png          # Map screen (Dark Mode)
-│   ├── producers.png         # Producers showcase grid
-│   ├── auth.png              # Split-screen Producer / Distributor login
-│   └── reviews.png           # Below-map farm cards and customer reviews
+│   └── auth.png              # Split-screen Producer / Distributor login
 ├── app.py                    # Streamlit UI, map rendering, and page navigation
 ├── logic.py                  # Filtering, pricing, and notification routing functions
 ├── requirements.txt          # Required Python packages
